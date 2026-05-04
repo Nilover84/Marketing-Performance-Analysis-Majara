@@ -15,3 +15,4 @@ This project analyzes 200,000 marketing campaign records to identify the most pr
 - **Data Cleaning:** Handled dates, currency symbols, and data types for accurate analysis.
 
 ## 📈 Visualizations
+"Developed and Managed by Fatma Mansour"
